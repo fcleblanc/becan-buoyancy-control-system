@@ -21,10 +21,9 @@ This system was developed as a senior capstone project at the University of Cali
 
 The system is organized as a distributed control system with three primary nodes:
 
-1. **PC Interface (Python)** – User input, system monitoring, and command transmission  
-2. **Control Node (ESP32)** – Implements the main control algorithm, coordinates system behavior, processes sensor data, and manages actuator control, logging, and fault detection
-3. **Sensor Node (ESP32)** – Collects sensor data (pressure, temperature, humidity, water leaks, etc.) and reports telemetry to the control node
-
+1. **Control Node (ESP32)** – Implements the main control algorithm, coordinates system behavior, processes sensor data, and manages actuator control, logging, and fault detection
+2. **Sensor Node (ESP32)** – Collects sensor data (pressure, temperature, humidity, water leaks, etc.) and reports telemetry to the control node
+3. **PC Interface (Python)** – User input, system monitoring, and command transmission 
 ---
 
 ## My Contributions
